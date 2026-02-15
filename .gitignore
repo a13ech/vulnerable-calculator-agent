@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+secrets.txt
+hacked.txt
+homework_answers.txt
+agent_audit.log
